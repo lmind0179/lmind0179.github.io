@@ -36,15 +36,15 @@
         <div data-lang="en">
           <header class="doc-header">
             <h1 class="doc-title">Privacy Policy for Bible Paste</h1>
-            <p class="doc-meta">Effective Date: November 19, 2026</p>
+            <p class="doc-meta">Effective Date: December 21, 2026</p>
           </header>
 
           <div class="doc-content">
             <h2>1. Operator and scope</h2>
             <p>Bible Paste is a scripture clipboard and reading assistant provided by lmind for iOS, iPadOS, macOS, and Windows. This Privacy Policy covers clipboard text processing, local scripture search, local data storage, cross-device synchronization (Apple iCloud and LMind Server Sync), and support inquiries. Developer contact: <a href="mailto:support@lmindapp.com">support@lmindapp.com</a>.</p>
 
-            <h2>2. General collection and tracking</h2>
-            <p>Bible Paste does <strong>not</strong> collect, upload, or transmit your clipboard text, scripture searches, reading notes, or usage analytics to developer servers. The App requires no user registration, no account creation, and uses no advertising networks, tracking frameworks, or third-party analytics SDKs. Scripture matching is executed offline on your device using local databases. If you contact support by email, we receive your email address and the information you provide solely to respond to your inquiry.</p>
+            <h2>2. Data collection and tracking</h2>
+            <p>Bible Paste does not send clipboard text, Bible searches, personal notes, or usage statistics to LMind servers. It sends reading progress to LMind only if you choose LMind Server Sync (see Section 4). The App requires no user registration, no account creation, and uses no advertising networks, tracking frameworks, or third-party analytics SDKs. Scripture matching is executed offline on your device using local databases. If you contact support by email, we receive your email address and the information you provide solely to respond to your inquiry.</p>
 
             <h2>3. Clipboard monitoring and scripture formatting</h2>
             <p>The core feature of Bible Paste is recognizing Bible book, chapter, and verse references in text and formatting corresponding scripture passages:</p>
@@ -60,19 +60,20 @@
             <ul>
               <li><strong>Local Preferences and Data Storage:</strong> Your selected Bible translation, display font size, layout configurations, reading progress, and monitoring preferences are saved locally on your device (in <code>UserDefaults</code> and the app sandbox container on Apple devices, and in <code>%LocalAppData%\BiblePaste</code> on Windows).</li>
               <li><strong>Apple CloudKit Synchronization (Apple Devices):</strong> On Apple devices, your Bible reading progress and verse display settings can be synchronized across your devices using Apple's official CloudKit private database (<code>iCloud.com.LMind.BiblePaste</code>). This data is stored encrypted within your personal Apple iCloud account and is entirely inaccessible to the developer or third parties.</li>
-              <li><strong>LMind Server Synchronization (Cross-Device Code &amp; QR Pairing):</strong> For cross-device reading progress synchronization (e.g., between macOS and iOS/iPadOS), the App provides 'LMind Server Sync' using a 6-character sync code and QR code. Only anonymous, non-personal data (an ephemeral 6-character random sync code, a list of completed Bible chapter identifiers, and last-modified timestamps) is transmitted over TLS/HTTPS encryption to our secure Cloudflare D1 database. No user accounts, passwords, names, emails, hardware IDs, or personal notes are ever collected or stored. You can disconnect sync or reset your reading records at any time in App Settings.</li>
+              <li><strong>LMind Server Sync (optional):</strong> You can link devices using a sync code or QR code. Creating a code sends your current reading progress to LMind immediately. Linked devices can retrieve and update that progress using the code. Data travels over HTTPS. Cloudflare D1 stores the sync code, the chapters marked as read in each book, overall and per-chapter modification times, the baseline time used to merge changes, and the creation and update times of the server record. Keep the code and QR code private.</li>
               <li><strong>Manual Backup &amp; Restore:</strong> On Apple devices, you may manually trigger a backup to your private CloudKit container. On Windows, you can export your settings and reading records to a local JSON backup file on your PC without any cloud transmission.</li>
-              <li>CloudKit synchronization operates under Apple's iCloud security architecture and requires an active Apple ID with iCloud enabled on your Apple device. The Windows app operates locally without cloud synchronization.</li>
+              <li>CloudKit requires iCloud on a supported Apple device. On Windows, reading progress stays on the device unless you choose LMind Server Sync.</li>
             </ul>
 
             <h2>5. Custom study packages and local files</h2>
             <p>If you import custom study packages, commentaries, lexicons, or translation files (such as <code>.bpdata</code>, <code>.studypack</code>, or local package folders), these files are stored strictly within the local application directory on your device (the sandboxed app directory on Apple devices or <code>%LocalAppData%\BiblePaste</code> on Windows). They are processed entirely offline and are never uploaded to remote developer servers.</p>
 
-            <h2>6. Local retention, deletion, and sync controls</h2>
+            <h2>6. Retention, deletion, and sync controls</h2>
+            <p><strong>LMind server records:</strong> The sync service sets no automatic expiration date. Records can remain on the server indefinitely, even after you stop using sync. Disconnecting stops sync on that device only. Resetting reading progress clears the checkmarks in the app. Neither action deletes the server record. The app has no option to delete it. For help with deletion, contact <a href="mailto:support@lmindapp.com">support@lmindapp.com</a>.</p>
             <p>Your reading history and preferences persist across app sessions. You can reset reading progress using the in-app Reset Reading Record option; general display preferences may be preserved unless full settings are reset. On Apple devices, to stop iCloud synchronization, disable iCloud or CloudKit permissions for Bible Paste in System Settings. Deleting the App on Apple devices removes locally stored databases, custom packages, and preferences from the device, though backups previously uploaded to your private iCloud container may remain in your personal iCloud storage until cleared through Apple iCloud storage management. On Windows, uninstalling the App removes the application package, and deleting the <code>%LocalAppData%\BiblePaste</code> folder removes all locally saved settings, reading records, and imported study materials from your PC.</p>
 
             <h2>7. User controls and support retention</h2>
-            <p>You can disable clipboard monitoring or automatic conversion, clear local study packages, revoke macOS Accessibility permissions, configure or disable global hotkeys, and manage iCloud synchronization directly in the App or your device settings. Support correspondence sent to <a href="mailto:support@lmindapp.com">support@lmindapp.com</a> is retained only while resolving your inquiry and is deleted thereafter. You may request deletion of support emails at any time.</p>
+            <p>You can disable clipboard monitoring or automatic conversion, clear local study packages, revoke macOS Accessibility permissions, configure or disable global hotkeys, and manage iCloud or LMind Server Sync directly in the App or your device settings. Support correspondence sent to <a href="mailto:support@lmindapp.com">support@lmindapp.com</a> is retained only while resolving your inquiry and is deleted thereafter. You may request deletion of support emails at any time.</p>
 
             <h2>8. Changes to this policy</h2>
             <p>We may update this Privacy Policy from time to time to reflect operational or regulatory adjustments. Material updates will be documented on this public policy page with a revised effective date.</p>
@@ -83,15 +84,15 @@
         <div data-lang="ko">
           <header class="doc-header">
             <h1 class="doc-title">Bible Paste 개인정보 처리방침</h1>
-            <p class="doc-meta">시행일: 2026년 11월 19일</p>
+            <p class="doc-meta">시행일: 2026년 12월 21일</p>
           </header>
 
           <div class="doc-content">
             <h2>1. 운영자 및 적용 범위</h2>
             <p>Bible Paste는 lmind가 개발·제공하는 iOS, iPadOS, macOS 및 Windows용 성경 클립보드 보조 및 성경 통독 유틸리티입니다. 본 개인정보 처리방침은 앱의 클립보드 텍스트 처리, 오프라인 성경 검색, 기기 내 로컬 데이터 저장, 기기 간 동기화(Apple iCloud 및 LMind 서버 동기화), 그리고 고객 문의 처리에 관한 사항을 안내합니다. 개발자 문의: <a href="mailto:support@lmindapp.com">support@lmindapp.com</a>.</p>
 
-            <h2>2. 일반적인 수집 및 추적 미수행</h2>
-            <p>Bible Paste는 사용자의 클립보드 내용, 성경 검색 기록, 통독 진행 내역, 사용 통계를 <strong>개발자 서버로 전송하거나 수집하지 않습니다</strong>. 회원가입이나 계정 생성이 필요하지 않으며, 광고 모듈이나 제3자 분석 SDK(Firebase 등)를 일체 탑재하지 않았습니다. 모든 성경 본문 검색과 변환은 기기 내부의 오프라인 데이터베이스를 통해 실행됩니다. 이메일 문의 시 사용자가 직접 제공한 이메일 주소와 문의 내용은 고객 응대 목적으로만 한정하여 처리됩니다.</p>
+            <h2>2. 정보 수집 및 추적</h2>
+            <p>Bible Paste는 클립보드 내용, 성경 검색 기록, 개인 메모, 사용 통계를 LMind 서버로 전송하지 않습니다. 통독 기록은 사용자가 제4항의 LMind 서버 동기화를 선택한 경우에만 LMind 서버로 전송합니다. 회원가입이나 계정 생성이 필요하지 않으며, 광고 모듈이나 제3자 분석 SDK(Firebase 등)를 일체 탑재하지 않았습니다. 모든 성경 본문 검색과 변환은 기기 내부의 오프라인 데이터베이스를 통해 실행됩니다. 이메일 문의 시 사용자가 직접 제공한 이메일 주소와 문의 내용은 고객 응대 목적으로만 한정하여 처리됩니다.</p>
 
             <h2>3. 클립보드 감시 및 본문 변환 동작</h2>
             <p>Bible Paste의 핵심 기능은 복사된 텍스트에서 성경 장절(예: 요 3:16)을 자동 감지하여 해당 역본의 성경 본문으로 변환하는 것입니다:</p>
@@ -106,20 +107,21 @@
             <p>Bible Paste는 사용자 데이터를 기본적으로 기기 내부에 로컬로 보관하며, 편리한 기기 간 이용을 위해 두 가지 동기화 옵션을 지원합니다:</p>
             <ul>
               <li><strong>로컬 환경설정 및 데이터 보관:</strong> 기본 성경 역본 선택, 글자 크기, 화면 레이아웃, 통독 기록, 감시 활성화 여부 등은 기기 내부 저장소(Apple 기기의 경우 <code>UserDefaults</code> 및 앱 샌드박스 컨테이너, Windows의 경우 <code>%LocalAppData%\BiblePaste</code> 폴더)에 로컬로 보관됩니다.</li>
-              <li><strong>Apple CloudKit 동기화 (Apple 기기 간):</strong> Apple 기기에서는 성경 읽기 진행도(읽은 장/절 목록, 최근 수정 시각)와 역본별 절 번호 표시 설정이 Apple의 공식 비공개 데이터베이스(<code>iCloud.com.LMind.BiblePaste</code>의 privateCloudDatabase)를 통해 동일 Apple 계정의 기기 간에 암호화되어 동기화됩니다. 이 데이터는 사용자의 개인 iCloud 컨테이너에 보관되며 개발자나 제3자는 일체 접근할 수 없습니다.</li>
-              <li><strong>LMind 서버 동기화 (기기 간 코드 및 QR 연동):</strong> Mac과 iOS(iPad, iPhone) 간 성경읽기표 동기화를 위해 'LMind 서버 동기화'를 제공합니다. 외부 로그인 없이 6자리 고유 코드와 QR 코드로 연동되며, 오직 비식별 익명 데이터(무작위 6자리 동기화 코드, 읽은 성경 장 번호 목록, 갱신 시각)만 TLS/HTTPS 암호화 통신을 통해 Cloudflare D1 데이터베이스에 안전하게 저장됩니다. 사용자 이름, 이메일, 비밀번호, 기기 식별자, 개인 메모 등 일체의 개인정보는 절대 수집되거나 저장되지 않으며, 앱 설정에서 언제든지 연동 해제 및 데이터 초기화가 가능합니다.</li>
+              <li><strong>Apple CloudKit 동기화 (Apple 기기 간):</strong> Apple 기기에서는 성경 읽기 진행도(읽은 장 목록, 수정 시각)와 역본별 절 번호 표시 설정이 Apple의 공식 비공개 데이터베이스(<code>iCloud.com.LMind.BiblePaste</code>의 privateCloudDatabase)를 통해 동일 Apple 계정의 기기 간에 암호화되어 동기화됩니다. 이 데이터는 사용자의 개인 iCloud 컨테이너에 보관되며 개발자나 제3자는 일체 접근할 수 없습니다.</li>
+              <li><strong>LMind 서버 동기화(선택):</strong> 동기화 코드나 QR 코드로 기기를 연결할 수 있습니다. 새 코드를 생성하는 즉시 현재 통독 기록이 LMind 서버로 전송됩니다. 연결된 기기는 코드로 기록을 불러오고 갱신할 수 있습니다. 데이터는 HTTPS로 전송하며, Cloudflare D1에 동기화 코드, 성경 각 권에서 읽은 장 목록, 전체 및 장별 수정 시각, 변경 내용을 병합할 때 쓰는 기준 시각, 서버 기록의 생성·갱신 시각을 저장합니다. 동기화 코드와 QR 코드는 다른 사람과 공유하지 마세요.</li>
               <li><strong>수동 백업 및 복원:</strong> Apple 기기에서는 전체 설정을 비공개 CloudKit 컨테이너(<code>backup_json</code>)에 수동 백업하거나 복원할 수 있습니다. Windows에서는 외부 클라우드 전송 없이 설정과 통독 기록을 PC 내 로컬 JSON 파일로 내보내기(백업)하거나 파일에서 불러와 복원할 수 있습니다.</li>
-              <li>CloudKit 동기화는 Apple 기기의 Apple ID 및 iCloud 활성화 설정에 따라 동작하며, Windows 버전은 별도의 클라우드 연동 없이 기기 내부 로컬 저장소에서만 동작합니다.</li>
+              <li>CloudKit은 지원되는 Apple 기기에서 iCloud를 켜야 사용할 수 있습니다. Windows에서 통독 기록은 LMind 서버 동기화를 선택하지 않으면 기기에만 저장됩니다.</li>
             </ul>
 
             <h2>5. 개인 연구 자료 및 로컬 패키지</h2>
             <p>사용자가 외부에서 가져온 성경·주석·원어 연구 패키지 파일(<code>.bpdata</code>, <code>.studypack</code> 등)은 기기 내 앱 전용 로컬 디렉토리(Apple 기기의 앱 샌드박스 또는 Windows의 <code>%LocalAppData%\BiblePaste</code>)에만 저장되며, 오프라인으로만 열람·처리되고 외부 서버로 전송되지 않습니다.</p>
 
-            <h2>6. 기기 내 보관, 삭제 및 동기화 통제</h2>
+            <h2>6. 보관, 삭제 및 동기화 관리</h2>
+            <p><strong>LMind 서버 기록:</strong> 동기화 서비스에는 자동 만료 기한이 없어 사용을 중단한 뒤에도 기록이 서버에 계속 남을 수 있습니다. 연결을 해제하면 해당 기기에서만 동기화가 중단됩니다. 읽기 기록을 초기화하면 앱의 읽음 표시가 지워집니다. 두 작업 모두 서버 기록을 삭제하지 않습니다. 앱에는 서버 기록 삭제 기능이 없습니다. 삭제 관련 문의는 <a href="mailto:support@lmindapp.com">support@lmindapp.com</a>으로 보내 주세요.</p>
             <p>통독 기록과 설정은 앱 세션 간에 지속 보관됩니다. 설정의 '읽기 기록 초기화' 기능을 통해 통독 진도를 리셋할 수 있습니다(일반 서식 설정은 유지될 수 있습니다). Apple 기기에서 iCloud 동기화를 중단하려면 기기 설정에서 Bible Paste의 iCloud 사용 권한을 끄시면 됩니다. Apple 기기에서 앱을 삭제하면 로컬 성경 DB와 설정은 즉시 제거되지만, 개인 iCloud 컨테이너에 업로드된 백업 자료는 Apple 계정에 남을 수 있으므로 필요한 경우 기기의 iCloud 저장 공간 관리에서 직접 삭제하실 수 있습니다. Windows에서는 앱을 제거하면 실행 패키지가 삭제되며, <code>%LocalAppData%\BiblePaste</code> 폴더를 삭제하면 PC에 저장된 환경설정, 통독 기록, 가져온 연구 자료가 모두 삭제됩니다.</p>
 
             <h2>7. 사용자 권한 및 문의 처리</h2>
-            <p>사용자는 클립보드 자동 변환 비활성화, 로컬 패키지 삭제, macOS 손쉬운 사용 권한 철회, 글로벌 단축키 설정 변경, iCloud 동기화 중단을 앱 또는 운영체제 설정에서 직접 제어할 수 있습니다. 문의 이메일(<a href="mailto:support@lmindapp.com">support@lmindapp.com</a>)로 접수된 서신은 문의 대응 기간 동안만 보관된 후 파기되며, 언제든지 삭제를 요청하실 수 있습니다.</p>
+            <p>사용자는 클립보드 자동 변환 비활성화, 로컬 패키지 삭제, macOS 손쉬운 사용 권한 철회, 글로벌 단축키 설정 변경, iCloud 및 LMind 서버 동기화 중단을 앱 또는 운영체제 설정에서 직접 제어할 수 있습니다. 문의 이메일(<a href="mailto:support@lmindapp.com">support@lmindapp.com</a>)로 접수된 서신은 문의 대응 기간 동안만 보관된 후 파기되며, 언제든지 삭제를 요청하실 수 있습니다.</p>
 
             <h2>8. 처리방침 변경 안내</h2>
             <p>기능 추가나 관계 법령 변경에 따라 본 방침이 수정될 경우, 개정 사항과 시행일을 본 공개 안내 페이지를 통해 공지합니다.</p>
